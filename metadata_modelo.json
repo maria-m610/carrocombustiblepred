@@ -1,0 +1,49 @@
+{
+  "proyecto": "Predicción del consumo de combustible (mpg) - dataset mpg de seaborn",
+  "fecha": "2026-12-05",
+  "modelo": "Regresión lineal",
+  "hiperparametros": {
+    "alpha": 0.1,
+    "l1_ratio": 0.9,
+    "degree": 2
+  },
+  "seleccion": {
+    "anova_p": 0.5961,
+    "regla": "ANOVA no rechaza H0: todos son estadísticamente equivalentes → se elige por parsimonia (el más simple)"
+  },
+  "variable_objetivo": "mpg (millas por galón)",
+  "columnas_entrada": [
+    "weight",
+    "acceleration",
+    "origin"
+  ],
+  "rangos_entrenamiento": {
+    "weight": [
+      1613.0,
+      5140.0
+    ],
+    "acceleration": [
+      8.0,
+      24.8
+    ]
+  },
+  "categorias_origin": [
+    "europe",
+    "japan",
+    "usa"
+  ],
+  "metricas_prueba": {
+    "MAE prueba": 2.9881,
+    "MAPE prueba (%)": 12.7373,
+    "MSE prueba": 14.5757,
+    "RMSE prueba": 3.8178,
+    "R² prueba": 0.746
+  },
+  "versiones": {
+    "python": "3.13.18",
+    "scikit-learn": "1.6.1",
+    "pandas": "2.2.3",
+    "numpy": "2.3.5",
+    "joblib": "1.6.0"
+  }
+}
